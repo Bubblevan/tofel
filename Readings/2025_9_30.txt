@@ -1,0 +1,20 @@
+Methane/ˈmiːθeɪn/n.甲烷/It consists mainly of ices (water,methane, ammonia) with bits of dust embedded in it./它主要由冰（水、甲烷、氨）组成，其中嵌入了少量尘埃。
+Ammonia/əˈməʊniə/n.氨/It consists mainly of ices (water,methane, ammonia) with bits of dust embedded in it./它主要由冰（水、甲烷、氨）组成，其中嵌入了少量尘埃。
+Halo/ˈheɪləʊ/n.（天体周围的）晕；彗发/This forms a gigantic halo around the ice ball./这会在冰球周围形成一个巨大的晕圈。
+Coma/ˈkəʊmə/n.（彗星的）彗发/This halo-called the coma extends out tens of thousands of kilometers from the icy core./这个被称为彗发的晕圈从冰核向外延伸数万公里。
+Nucleus/ˈnjuːkliəs/n.（彗星的）彗核/This halo-called the coma extends out tens of thousands of kilometers from the icy core, which is the nucleus of the comet./这个被称为彗发的晕圈从冰核——即彗星的彗核——向外延伸数万公里。
+Constituent/kənˈstɪtjuənt/n.成分；组成部分/Ultraviolet radiation from the Sun breaks down the vapor molecules into their constituents./太阳的紫外线辐射会将蒸汽分子分解成其组成成分。
+Excited/ɪkˈsaɪtɪd/adj.（原子、离子等）激发的/These components can be excited by absorbing radiation from the Sun./这些成分可以通过吸收太阳辐射而被激发。
+Luminosity/ˌluːmɪˈnɒsəti/n.亮度；发光度/contributing to the luminosity of the coma./为彗发的亮度做出贡献。
+Impart/ɪmˈpɑːt/v.赋予；给予/In bouncing off a dust particle, it imparts a tiny, but perceptible, momentum change to the dust particle./在从尘埃粒子上反弹时，光子会给尘埃粒子带来微小但可察觉的动量变化。
+High-velocity/ˌhaɪ vəˈlɒsəti/adj.高速的/the high-velocity charged particles of the solar wind/太阳风中的高速带电粒子
+Charged particle/tʃɑːdʒd ˈpɑːtɪkl/n.带电粒子/the high-velocity charged particles of the solar wind/太阳风中的高速带电粒子
+Bluish-colored/ˌbluːɪʃ ˈkʌləd/adj.淡蓝色的/these excited ions emit photons and form a luminous,bluish-colored tail/这些受激离子发射光子，形成一条发光的淡蓝色彗尾
+Debris/ˈdebriː/n.碎片；残骸/Some of this debris may get strewn across Earth's orbit around the Sun./其中一些碎片可能会散布在地球绕太阳运行的轨道上。
+Strewn/struːn/v.散布；撒播（strew的过去分词）/Some of this debris may get strewn across Earth's orbit around the Sun./其中一些碎片可能会散布在地球绕太阳运行的轨道上。
+Streak of light/ˈstriːk ɒv laɪt/n.光迹/The air friction can cause one of these bits of matter to produce a brief streak of light/空气摩擦会使这些物质碎片中的一块产生短暂的光迹
+Depleted/dɪˈpliːtɪd/adj.耗尽的；枯竭的/eventually it will be depleted to the point where it is no longer visible./最终它会耗尽物质，直至不再可见。
+Dissipate/ˈdɪsɪpeɪt/v.消散；消失/where do the new comets come from to replace the old ones that dissipate and vanish from view?/新的彗星从何而来，以取代那些消散并从视野中消失的旧彗星呢？
+Astronomical unit/ˌæstrəˈnɒmɪkl ˈjuːnɪt/n.天文单位（AU，天文学长度单位）/extends out to about 50,000 astronomical units./向外延伸约5万个天文单位。
+Perturb/pəˈtɜːb/v.扰乱；使紊乱/The gravitational influence of a passing star can be sufficient to perturb the orbit of one of these chunks/一颗经过的恒星的引力影响足以扰乱其中一块物质的轨道
+Proximity/prəkˈsɪməti/n.接近；距离/The type of tail exhibited by a comet depends on its proximity to the Sun./彗星所呈现的彗尾类型取决于它与太阳的距离。
